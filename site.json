@@ -313,22 +313,7 @@
     },
     {
       "id": "Retake #5",
-      "ip": "185.171.25.85:27015",
-      "type": "Retake"
-    },
-    {
-      "id": "Retake #6",
-      "ip": "213.146.184.2:2705",
-      "type": "Retake"
-    },
-    {
-      "id": "Retake #7",
-      "ip": "213.146.184.2:27016",
-      "type": "Retake"
-    },
-    {
-      "id": "Retake #8",
-      "ip": "213.146.184.2:27017",
+      "ip": "connect 213.146.184.2:2005",
       "type": "Retake"
     },
     {
@@ -352,12 +337,7 @@
       "type": "Deathmatch"
     },
     {
-      "id": "5x5",
-      "ip": "213.146.184.2:27014",
-      "type": "Pro/Pub"
-    },
-    {
-      "id": "Surf Timer | Tier 1-2",
+      "id": "Surf Timer",
       "ip": "185.171.25.76:27015",
       "type": "Surf"
     },
